@@ -28643,5 +28643,90 @@
         "sell": 26300.0
       }
     }
+  },
+  "2026-12-05": {
+    "date_dd": "05/12/2026",
+    "banks": {
+      "Vietcombank": {
+        "cash": 25870.0,
+        "transfer": 25900.0,
+        "sell": 26280.0
+      },
+      "VietinBank": {
+        "cash": 25608.0,
+        "transfer": 25673.0,
+        "sell": 26053.0
+      },
+      "BIDV": {
+        "cash": 25665.0,
+        "transfer": 25665.0,
+        "sell": 26045.0
+      },
+      "Agribank": {
+        "cash": 25610.0,
+        "transfer": 25640.0,
+        "sell": 26020.0
+      },
+      "Techcombank": {
+        "cash": 25651.0,
+        "transfer": 25665.0,
+        "sell": 26030.0
+      },
+      "ACB": {
+        "cash": 25880.0,
+        "transfer": 25910.0,
+        "sell": 26270.0
+      },
+      "Sacombank": {
+        "cash": 25660.0,
+        "transfer": 25660.0,
+        "sell": 26030.0
+      },
+      "TPBank": {
+        "cash": 25203.0,
+        "transfer": 25590.0,
+        "sell": 26020.0
+      },
+      "VPBank": {
+        "cash": 25610.0,
+        "transfer": 25610.0,
+        "sell": 26020.0
+      },
+      "HDBank": {
+        "cash": 25610.0,
+        "transfer": 25640.0,
+        "sell": 26010.0
+      },
+      "Eximbank": {
+        "cash": 25640.0,
+        "transfer": 25670.0,
+        "sell": 26030.0
+      },
+      "OCB": {
+        "cash": 25620.0,
+        "transfer": 25660.0,
+        "sell": 26040.0
+      },
+      "SeaBank": {
+        "cash": 25670.0,
+        "transfer": 25670.0,
+        "sell": 26050.0
+      },
+      "VietABank": {
+        "cash": 25640.0,
+        "transfer": 25690.0,
+        "sell": 26040.0
+      },
+      "PVcomBank": {
+        "cash": 25610.0,
+        "transfer": 25640.0,
+        "sell": 26020.0
+      },
+      "MSB": {
+        "cash": 25300.0,
+        "transfer": 25300.0,
+        "sell": 26300.0
+      }
+    }
   }
 }
