@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-09T04:30:44+07:00",
+  "timestamp": "2026-12-09T08:46:12+07:00",
   "date_dd": "09/12/2026",
   "date_iso": "2026-12-09",
   "banks": {
     "Vietcombank": {
-      "cash": 25820.0,
-      "transfer": 25850.0,
-      "sell": 26230.0
+      "cash": 25790.0,
+      "transfer": 25820.0,
+      "sell": 26200.0
     },
     "VietinBank": {
       "cash": 25608.0,
@@ -79,9 +79,9 @@
       "sell": 26020.0
     },
     "MSB": {
-      "cash": 25870.0,
-      "transfer": 25870.0,
-      "sell": 26240.0
+      "cash": 25840.0,
+      "transfer": 25840.0,
+      "sell": 26191.0
     }
   }
 }
