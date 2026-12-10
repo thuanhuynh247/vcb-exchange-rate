@@ -28988,9 +28988,9 @@
     "date_dd": "10/12/2026",
     "banks": {
       "Vietcombank": {
-        "cash": 25730.0,
-        "transfer": 25760.0,
-        "sell": 26140.0
+        "cash": 25750.0,
+        "transfer": 25780.0,
+        "sell": 26160.0
       },
       "VietinBank": {
         "cash": 25608.0,
@@ -29013,9 +29013,9 @@
         "sell": 26030.0
       },
       "ACB": {
-        "cash": 25740.0,
-        "transfer": 25770.0,
-        "sell": 26130.0
+        "cash": 25770.0,
+        "transfer": 25800.0,
+        "sell": 26160.0
       },
       "Sacombank": {
         "cash": 25660.0,
@@ -29063,9 +29063,9 @@
         "sell": 26020.0
       },
       "MSB": {
-        "cash": 25698.0,
-        "transfer": 25698.0,
-        "sell": 26011.0
+        "cash": 25778.0,
+        "transfer": 25778.0,
+        "sell": 26138.0
       }
     }
   }
