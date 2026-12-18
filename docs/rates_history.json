@@ -29583,9 +29583,9 @@
     "date_dd": "18/12/2026",
     "banks": {
       "Vietcombank": {
-        "cash": 25820.0,
-        "transfer": 25850.0,
-        "sell": 26230.0
+        "cash": 25840.0,
+        "transfer": 25870.0,
+        "sell": 26250.0
       },
       "VietinBank": {
         "cash": 25608.0,
@@ -29658,9 +29658,9 @@
         "sell": 26020.0
       },
       "MSB": {
-        "cash": 25820.0,
-        "transfer": 25820.0,
-        "sell": 26242.0
+        "cash": 25948.0,
+        "transfer": 25948.0,
+        "sell": 26306.0
       }
     }
   }
